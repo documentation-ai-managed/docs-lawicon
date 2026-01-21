@@ -1,0 +1,123 @@
+---
+title: Core Features of Lawicon
+description: Explore the essential features of Lawicon that enable seamless organization and management of project documentation. From collaboration tools to version control, see how to leverage each capability.
+---
+
+## Overview
+
+Lawicon provides powerful tools to organize, collaborate on, and manage your project documentation effectively. You create structured hierarchies, edit in real-time with teams, track changes precisely, search efficiently, and share outputs seamlessly.
+
+<Columns cols={3}>
+  <Card title="Document Organization" icon="folder-tree" href="#organization">
+    Build intuitive hierarchies for your docs.
+  </Card>
+  <Card title="Real-time Collaboration" icon="users" href="#collaboration">
+    Edit together without conflicts.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="#version-history">
+    Track and revert changes easily.
+  </Card>
+  <Card title="Search & Tagging" icon="search" href="#search-tagging">
+    Find content quickly with smart tools.
+  </Card>
+  <Card title="Export & Sharing" icon="share-2" href="#export-sharing">
+    Distribute docs in multiple formats.
+  </Card>
+</Columns>
+
+## Document Organization and Hierarchy
+
+Organize your documentation into nested pages, folders, and sections. You drag and drop to restructure, creating a clear information architecture that scales with your project.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder-plus">
+    Click the `{+ New}` button and select `Folder`. Name it `API Reference`.
+  </Step>
+  <Step title="Add Nested Pages" icon="file-plus">
+    Inside the folder, create pages like `Endpoints` and `Authentication`.
+  </Step>
+  <Step title="Reorder with Drag & Drop" icon="move">
+    Drag pages to nest them under parent folders for logical hierarchy.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use the outline view to visualize your entire hierarchy at a glance.
+</Callout>
+
+## Collaboration and Real-time Editing
+
+Invite team members to co-edit documents simultaneously. Changes appear instantly, with presence indicators showing who edits what.
+
+<Tabs>
+  <Tab title="Invite Collaborators" icon="user-plus">
+    In document settings, add emails or generate share links with edit permissions.
+  </Tab>
+  <Tab title="Real-time Cursors" icon="mouse-pointer">
+    See colored cursors and selection highlights from other users live.
+  </Tab>
+  <Tab title="Commenting" icon="message-circle">
+    Add inline comments for feedback without altering the main content.
+  </Tab>
+</Tabs>
+
+## Version History and Change Tracking
+
+Every edit creates a version snapshot. You review diffs, restore previous states, or branch for experiments.
+
+```mermaid
+graph TD
+    A[Current Doc] --> B[View History]
+    B --> C[Compare Versions]
+    C --> D[Restore] | E[Branch]
+```
+
+<Expandable title="Advanced Branching" default-open="false">
+  Create branches for major updates:
+
+````javascript
+// Example: Branch via API
+const branchDoc = await lawicon.api.docs.branch({
+  docId: 'doc-123',
+  branchName: 'release-v2'
+});
+````
+
+</Expandable>
+
+## Search and Tagging Functionalities
+
+Search across all documents with full-text indexing. Add tags for categorization, filtering results precisely.
+
+| Feature | Description | Example Tags |
+|---------|-------------|--------------|
+| Global Search | Finds text, titles, and metadata | `api`, `auth` |
+| Tag Filtering | Narrow by custom labels | `#backend`, `#v1.0` |
+| Advanced Filters | Date, author, or type-based | `modified:>2024-01-01` |
+
+<Callout kind="info">
+  Prefix tags with `#` for quick recognition, like `#urgent` or `#draft`.
+</Callout>
+
+## Export and Sharing Options
+
+Export to PDF, Markdown, or HTML. Generate public links or embed docs in external sites.
+
+<CodeGroup tabs="Markdown,PDF,HTML">
+````markdown
+# Export to Markdown
+npm run lawicon-export --format=md output/docs/
+````
+
+````bash
+# CLI Export Example
+lawicon export project-abc --format=pdf --output=./exports/
+````
+
+````html
+<!-- Embed Code -->
+<iframe src="https://lawicon.app/embed/doc-123" width="100%" height="600"></iframe>
+````
+</CodeGroup>
+
+Start with organization to build a strong foundation, then layer on collaboration for team efficiency. These features integrate seamlessly, helping you maintain comprehensive, up-to-date documentation.

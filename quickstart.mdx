@@ -1,0 +1,134 @@
+---
+title: Getting Started with Lawicon
+description: Set up your Lawicon account and create your first documentation space in just a few minutes. This guide walks you through the initial steps to begin organizing your project docs.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: Existing documents in Markdown, PDF, or GitHub repo for import
+
+<Callout kind="info">
+  No software installation required. Lawicon runs entirely in your browser.
+</Callout>
+
+## Create and Verify Your Account
+
+Sign up for Lawicon in under 2 minutes.
+
+<Steps>
+  <Step title="Visit Lawicon" icon="globe">
+    Go to [https://app.lawicon.com](https://app.lawicon.com) and click **Sign Up**.
+  </Step>
+  <Step title="Enter Details" icon="user">
+    Provide your email, name, and a strong password. Accept the terms.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link from `no-reply@lawicon.com`. Click it to activate your account.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the app and sign in with your credentials.
+  </Step>
+</Steps>
+
+## Set Up Your First Documentation Workspace
+
+Workspaces organize your docs by project.
+
+<Steps>
+  <Step title="Create Workspace" icon="folder-plus">
+    From the dashboard, click **New Workspace**. Name it `My Project Docs` and add a description.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Inside the workspace, create your first page: **New Page** > Title it `README.md`.
+  </Step>
+</Steps>
+
+## Import Existing Documents
+
+Bring in your current docs seamlessly.
+
+<Tabs>
+  <Tab title="Manual Upload" icon="upload">
+    Drag and drop Markdown or PDF files into your workspace. Lawicon auto-parses Markdown.
+  </Tab>
+  <Tab title="GitHub Repo" icon="github">
+    Connect GitHub: **Settings** > **Integrations** > Authorize Lawicon. Select repo and import.
+  </Tab>
+  <Tab title="Markdown Example" icon="code">
+    For a sample import, use this Markdown structure:
+    
+    ````markdown
+    # Project Overview
+    
+    Welcome to your docs.
+    
+    ## Features
+    - Real-time editing
+    - Version history
+    
+    ```javascript
+    // Example code block
+    console.log("Hello, Lawicon!");
+    ```
+    ````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Imports preserve formatting, links, and code blocks.
+</Callout>
+
+## Basic Navigation and Interface Tour
+
+- **Sidebar**: Workspaces and pages list
+- **Editor**: WYSIWYG or Markdown mode (toggle via toolbar)
+- **Preview**: Live rendering on the right
+- **Search**: Top bar for quick finds
+
+<Columns cols={2}>
+  <Card title="Editor Modes" icon="edit-3" href="#editor-modes">
+    Switch between visual and code views.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Invite team members instantly.
+  </Card>
+</Columns>
+
+## Initial Customization Options
+
+Tailor your space right away.
+
+<Expandable title="Theme and Branding" default-open="true">
+  Go to **Workspace Settings** > **Appearance**:
+  - Set primary color to `#3B82F6`
+  - Upload logo
+  - Choose layout: Sidebar left/right
+</Expandable>
+
+<Expandable title="Permissions" default-open="false">
+  Manage access:
+  - Public, private, or role-based
+  - Add editors/viewers via email
+</Expandable>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your workspace with API keys.
+  </Card>
+  <Card title="Advanced Guides" icon="book-open" href="/guides">
+    Explore collaboration and versioning.
+  </Card>
+  <Card title="API Reference" icon="api" href="/api">
+    Automate with Lawicon's API.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Congratulations! You've set up Lawicon. Start editing your first page now.
+</Callout>

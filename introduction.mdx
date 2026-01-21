@@ -1,0 +1,109 @@
+---
+title: Introduction to Lawicon
+description: Discover Lawicon, a powerful documentation platform designed to help teams organize and manage project documentation efficiently. Learn about its key features, benefits, and how it streamlines your workflow.
+---
+
+## Overview
+
+Lawicon empowers teams to create, organize, and maintain comprehensive documentation sites with ease. You build interactive docs using MDX, leverage powerful components, and collaborate seamlessly without leaving your workflow. Streamline knowledge sharing for projects of any scale, from open-source libraries to enterprise tools.
+
+## Key Features
+
+Lawicon stands out with intuitive tools that make documentation effortless and engaging.
+
+<Columns cols={3}>
+  <Card title="Rich MDX Components" icon="components" href="#components">
+    Use pre-built components like `<Callout>`, `<Steps>`, and `<Tabs>` to create dynamic, interactive pages without custom code.
+  </Card>
+  <Card title="Collaborative Editing" icon="users" href="#collaboration">
+    Real-time editing, version history, and role-based access keep your team aligned.
+  </Card>
+  <Card title="Customizable Themes" icon="palette" href="#themes">
+    Tailor your site's look with CSS variables, including your brand color `#3B82F6`.
+  </Card>
+</Columns>
+
+## Benefits for Your Team
+
+You save time on documentation maintenance while delivering polished, user-friendly guides. Teams report 40% faster onboarding and reduced support tickets thanks to searchable, interactive docs. Lawicon scales with your projects, supporting everything from simple READMEs to full API references.
+
+<Callout kind="success">
+  Lawicon integrates with your Git workflow, so changes deploy automatically on push.
+</Callout>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://app.lawicon.com` with your email or GitHub.
+  </Step>
+  <Step title="New Site" icon="plus">
+    Click "New Documentation Site" and connect your repo.
+  </Step>
+  <Step title="Customize Theme" icon="settings">
+    Edit `theme.config.js` to set your brand:
+
+````javascript
+// theme.config.js
+export default {
+  brandColor: '#3B82F6',
+  logo: '/logo.svg'
+};
+````
+  </Step>
+  <Step title="Publish" icon="rocket">
+    Push changes to deploy your live site instantly.
+  </Step>
+</Steps>
+
+## Brand Guidelines
+
+Follow these to maintain consistency.
+
+<Expandable title="Primary Color Usage" default-open="true">
+  Use `#3B82F6` for primary buttons, links, and accents. Pair with neutrals for readability.
+
+  ```css
+  :root {
+    --brand-primary: #3B82F6;
+    --brand-primary-hover: #2563EB;
+  }
+  ```
+
+  Avoid using it for text on light backgrounds.
+</Expandable>
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// Embed Lawicon docs
+const embedUrl = 'https://docs.lawicon.com/embed/project-id';
+iframe.src = embedUrl;
+```
+```python
+# Python embed example
+embed_url = "https://docs.lawicon.com/embed/project-id"
+```
+</CodeGroup>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="book-open" href="/quickstart">
+    Dive into detailed setup instructions.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your docs with API keys and auth.
+  </Card>
+  <Card title="Advanced Components" icon="code" href="/components">
+    Explore all available UI components.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with latest releases.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Start with the Quickstart to build your first site. Questions? Check the `<a href="/help">Help Center</a>`.
+</Callout>

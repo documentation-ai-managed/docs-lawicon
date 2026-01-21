@@ -1,0 +1,169 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and bug fixes in Lawicon. This page lists recent releases with details on new features and changes.
+---
+
+## Recent Releases
+
+<Columns cols={3}>
+  <Card title="v1.2.0" icon="zap" href="#v1-2-0">
+    New real-time collaboration and performance boosts.
+  </Card>
+  <Card title="v1.1.0" icon="settings" href="#v1-1-0">
+    Enhanced search and custom themes.
+  </Card>
+  <Card title="v1.0.0" icon="rocket" href="#v1-0-0">
+    Initial stable release with core documentation features.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Subscribe to our RSS feed or join the Discord community to get notified about new releases.
+</Callout>
+
+## v1.2.0
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaborative editing for documents
+- Introduced version history with diff viewer
+- New export options including PDF and Markdown bundles
+
+## Improvements
+
+- Dashboard performance improved by `>40%`
+- Better mobile responsiveness across all pages
+- Enhanced search with fuzzy matching and filters
+
+## Bug Fixes
+
+- Fixed document locking issues during concurrent edits
+- Resolved export failures for large documents
+- Corrected sidebar navigation glitches on refresh
+
+</Update>
+
+## v1.1.0
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Custom themes and branding options
+- Advanced search with full-text indexing
+- Integration with `https://api.example.com` for external data embeds
+
+## Improvements
+
+- Faster page loads with lazy-loaded components
+- Improved accessibility with ARIA labels and keyboard navigation
+
+## Bug Fixes
+
+- Fixed authentication token refresh loops
+- Corrected table rendering in documentation previews
+- Patched potential XSS vulnerabilities in user inputs
+
+</Update>
+
+## v1.0.0
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core documentation workspace with folders and pages
+- Rich text editor with markdown support
+- User authentication via OAuth and API keys
+
+## Breaking Changes
+
+- Updated config format from YAML to JSON
+- Removed legacy v0.x import endpoints
+
+## Initial Setup Notes
+
+- Migrate existing data using the built-in importer
+
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to upgrade Lawicon to the latest version. Always back up your data first.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+
+    Create a full export of your workspace.
+
+````bash
+lawicon export --workspace all --output backup-2024-10-15.zip
+````
+
+  </Step>
+  <Step title="Update Package" icon="download">
+
+    <Tabs>
+      <Tab title="npm" icon="package">
+````bash
+npm install lawicon@latest
+````
+      </Tab>
+      <Tab title="Docker" icon="docker">
+````bash
+docker pull lawicon/lawicon:latest
+docker run -p 3000:3000 lawicon/lawicon:latest
+````
+      </Tab>
+    </Tabs>
+
+  </Step>
+  <Step title="Migrate Config" icon="settings">
+
+    Update your configuration file if needed.
+
+<CodeGroup tabs="JSON,YAML">
+````json
+{
+  "apiKey": "YOUR_API_KEY",
+  "theme": "dark",
+  "features": {
+    "collaboration": true
+  }
+}
+````
+````yaml
+apiKey: YOUR_API_KEY
+theme: dark
+features:
+  collaboration: true
+````
+</CodeGroup>
+
+  </Step>
+  <Step title="Restart and Verify" icon="check-circle">
+
+    Restart the service and check the dashboard at `https://dashboard.example.com`.
+
+    <Callout kind="success">
+      You're now running the latest version!
+    </Callout>
+
+  </Step>
+</Steps>
+
+## Release Summary
+
+| Version | Date       | Key Changes                  |
+|---------|------------|------------------------------|
+| v1.2.0  | 2024-10-15 | Collaboration, performance  |
+| v1.1.0  | 2024-09-20 | Search, themes              |
+| v1.0.0  | 2024-08-10 | Core features, stable release |
+
+<Expandable title="How to Contribute to Releases" default-open="false">
+
+Submit pull requests on GitHub. Focus on documentation improvements, bug reports, or feature suggestions via issues.
+
+</Expandable>
